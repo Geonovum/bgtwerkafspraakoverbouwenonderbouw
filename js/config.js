@@ -7,7 +7,7 @@ var respecConfig =
   specStatus: "wv",
   specType: "WA",
   license: "cc-by",
-  publishDate: "2026-11-26",
+  publishDate: "2026-12-07",
   github: "https://github.com/geonovum/bgtwerkafspraakoverbouwenonderbouw/",
   authors: [
     {
