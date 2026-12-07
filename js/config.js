@@ -3,7 +3,7 @@ var respecConfig =
 {
   title: "BGT Werkafspraak Overbouw en onderbouw",
   shortName: "bgtwerkafspraakoverbouwenonderbouw",
-  pubDomain: "bag",
+  pubDomain: "bgt",
   specStatus: "wv",
   specType: "WA",
   license: "cc-by",
