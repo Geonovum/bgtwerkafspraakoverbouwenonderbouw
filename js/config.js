@@ -4,7 +4,7 @@ var respecConfig =
   title: "BGT Werkafspraak Overbouw en onderbouw",
   shortName: "bgtwerkafspraakoverbouwenonderbouw",
   pubDomain: "bgt",
-  specStatus: "wv",
+  specStatus: "def",
   specType: "WA",
   license: "cc-by",
   publishDate: "2027-01-01",
