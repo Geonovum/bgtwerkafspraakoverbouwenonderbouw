@@ -10,8 +10,10 @@ var respecConfig =
   publishDate: "2027-01-01",
   publishVersion: [],
   github: "https://github.com/geonovum/bgtwerkafspraakoverbouwenonderbouw/",
+  // als voorgaand document cv/vv/def/ld bestaat (op docs):
   //previousMaturity: "def",
   //previousPublishDate: "2027-01-01",
+  // canonicalURI waarvoor?
   authors: [
     {
       name: "Geonovum",
