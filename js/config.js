@@ -8,7 +8,10 @@ var respecConfig =
   specType: "WA",
   license: "cc-by",
   publishDate: "2027-01-01",
+  publishVersion: [],
   github: "https://github.com/geonovum/bgtwerkafspraakoverbouwenonderbouw/",
+  //previousMaturity: "def",
+  //previousPublishDate: "2027-01-01",
   authors: [
     {
       name: "Geonovum",
