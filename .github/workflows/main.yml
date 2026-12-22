@@ -17,9 +17,9 @@ jobs:
   build:
     permissions:
       contents: write
-    uses: Geonovum/NL-ReSpec-workflows/.github/workflows/build.yml@6d5685c4551ea80fd22c04f589f38a29627e5aef
+    uses: Geonovum/NL-ReSpec-workflows/.github/workflows/build.yml@v1
     #6d5685c4551ea80fd22c04f589f38a29627e5aef 22/12/2026 haltonerror
-    #2cbfb1b391daa3af4658bb0a6b2ec7e5b80bcb3d 20/10/2026
+    #2cbfb1b391daa3af4658bb0a6b2ec7e5b80bcb3d 20/10/2026 oude v1
 
   publish:
     if: github.event_name == 'release'
