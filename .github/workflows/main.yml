@@ -17,7 +17,8 @@ jobs:
   build:
     permissions:
       contents: write
-    uses: Geonovum/NL-ReSpec-workflows/.github/workflows/build.yml@v1
+    uses: Geonovum/NL-ReSpec-workflows/.github/workflows/build.yml@1330b756fb4a3b470b15408d8cf4a9120993176f
+    #1330b756fb4a3b470b15408d8cf4a9120993176f
 
   publish:
     if: github.event_name == 'release'
